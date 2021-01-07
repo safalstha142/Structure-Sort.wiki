@@ -52,5 +52,6 @@ void main(){
 		printf("Student Id:\t%d\tName:\t%s\tContact:\t%s\n",s[i].sid,s[i].name,s[i].contact);
 
 }
+```
 
 # Happy Coding 😀😀
